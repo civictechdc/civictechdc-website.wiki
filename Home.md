@@ -3,8 +3,8 @@ This is the home of the Civic Tech DC Project Guide, a guide to the software and
 
 The sidebars on the right contain the basic categories of tools that Civic Tech DC uses. They are:
 * Communications (Slack, Workflows, Bookmarks)
-* Project Management (Projects, Issues)
-* Code (Repositories, Pull Requests, Wiki)
-* Deployment (Actions, Amazon Web Services)
+* Project Management (GitHub Projects, GitHub Issues)
+* Code (GitHub Repositories, Pull Requests, GitHub Wiki)
+* Deployment (GitHub Actions, Amazon Web Services)
 
 These wiki pages will mainly cover best practices regarding these tools, practices specific to Civic Tech DC, and how to decide what tools you want to use. They will not cover the basics of using those tools, although they may link to other documentation describing such.
